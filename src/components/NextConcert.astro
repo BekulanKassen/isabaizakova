@@ -11,7 +11,7 @@ const month = dayMonth(e.date, lang).split(' ')[1];
 ---
 <article class="next" data-in data-date={e.date} aria-labelledby="next-t">
   <div class="next-top"><span><i></i><span>{t(lang, 'nextConcert')}</span></span><span>{y}</span></div>
-  <div class="next-date"><b class="tnum">{d}</b><span>{month}, {weekday(e.date, lang)}<br>{e.time} · {e.ensemble[lang]}</span></div>
+  <div class="next-date"><b class="tnum">{d}</b><span>{month}, {weekday(e.date, lang)}<br>{e.time} · {e.ensemble[lang].split(' · ')[0]}</span></div>
   <p class="next-title" id="next-t">{e.title[lang]}{e.sample && <span class="sample-mark"> · {t(lang, 'sampleMark')}</span>}</p>
-  <a class="btn btn-seat" href={e.ticketUrl} target="_blank" rel="noopener"><span>{t(lang, 'ticketsFrom', { price: priceLabel(e.priceFrom, lang) })}</span><Arrow /></a>
+  <a class="btn btn-seat" href={e.ticketUrl} target="_blank" rel="noopener"><span>{e.priceFrom !== undefined ? t(lang, 'ticketsFrom', { price: priceLabel(e.priceFrom, lang) }) : t(lang, 'buyTicket')}</span><Arrow /></a>
 </article>

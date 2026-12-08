@@ -16,6 +16,6 @@ const { lang, event: e, index } = Astro.props;
     <h3>{e.title[lang]}</h3>
     <p>{e.ensemble[lang]}{e.sample && <span class="sample-mark"> · {t(lang, 'sampleMark')}</span>}</p>
   </div>
-  <span class="ev-price tnum">{priceLabel(e.priceFrom, lang)}</span>
+  <span class="ev-price tnum">{e.priceFrom !== undefined ? priceLabel(e.priceFrom, lang) : ''}</span>
   <a class="btn btn-seat btn-sm" href={e.ticketUrl} target="_blank" rel="noopener">{t(lang, 'ticket')}</a>
 </li>

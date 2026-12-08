@@ -2,16 +2,18 @@ import { expect, test } from '@playwright/test';
 
 const FX = 'http://127.0.0.1:4401';
 
-test('kk home: title, language switch, empty afisha', async ({ page }) => {
+test('kk home: title, language switch, the real December afisha', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-10T10:00:00+05:00'));
   await page.goto('/kk/');
   await expect(page.locator('html')).toHaveAttribute('lang', 'kk');
   await expect(page.locator('h1')).toContainText('Иса Байзақов');
   await expect(page.locator('.head .lang a[aria-current="true"]')).toHaveText('ҚАЗ');
   await expect(page.locator('.head .lang a', { hasText: 'РУС' })).toHaveAttribute('href', '/ru/');
-  await expect(page.locator('#afisha .ev')).toHaveCount(0);
-  await expect(page.locator('#afisha .ev-empty')).toContainText('Freedom Ticketon');
-  await expect(page.locator('.next')).toHaveCount(0);
-  await expect(page.locator('#afisha .chip')).toHaveCount(0);
+  await expect(page.locator('#afisha .ev')).toHaveCount(3);
+  await expect(page.locator('#afisha .ev').first()).toContainText('Мульт FIESTA');
+  await expect(page.locator('#afisha .ev-empty')).toBeHidden();
+  for (const a of await page.locator('#afisha .ev a.btn').all()) await expect(a).toHaveAttribute('href', /^https:\/\/ticketon\.kz\//);
+  await expect(page.locator('.next')).toContainText('22');
 });
 
 test('ru home has Russian text', async ({ page }) => {

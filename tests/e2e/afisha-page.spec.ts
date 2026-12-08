@@ -20,10 +20,11 @@ test('home shows at most 7 concerts and links to the full afisha', async ({ page
   await expect(page.locator('#afisha a[href="/kk/afisha/"]')).toHaveCount(1);
 });
 
-test('empty afisha page in the real build', async ({ page }) => {
+test('afisha page in the real build lists the December concerts', async ({ page }) => {
   await page.goto('/kk/afisha/');
   await expect(page.locator('html')).toHaveAttribute('lang', 'kk');
-  await expect(page.locator('.ev-empty')).toBeVisible();
+  await expect(page.locator('.ev')).toHaveCount(3);
+  await expect(page.locator('.ev-empty')).toBeHidden();
   await expect(page.locator('.head .lang a', { hasText: 'РУС' })).toHaveAttribute('href', '/ru/afisha/');
 });
 

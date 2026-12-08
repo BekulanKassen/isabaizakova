@@ -21,7 +21,7 @@ export const eventSchema = z.object({
   title: both,
   ensemble: both,
   genres: z.array(z.enum(GENRES)).min(1, 'хотя бы один жанр'),
-  priceFrom: z.number().int().nonnegative(),
+  priceFrom: z.number().int().nonnegative().optional(),  // left out when the poster gives no price
   ticketUrl: z.string().url().default(TICKETON),
   image: imageName,
   sample: z.boolean().optional(),
