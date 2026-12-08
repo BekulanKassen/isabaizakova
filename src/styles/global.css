@@ -757,3 +757,10 @@ h3{font-size:clamp(22px,2.1vw,30px);line-height:1.18}
   .news-paper .post:nth-child(2){padding-top:20px}
   .projects{margin-top:48px;padding:24px 20px}
 }
+
+/* The facade: a lighter veil, only where the caption sits, so the photograph stays clear */
+.arch-reveal img{object-position:50% 40%}
+.arch-reveal::after{background:linear-gradient(180deg,rgba(11,36,31,0) 55%,rgba(11,36,31,.82) 100%)}
+.hall-cap h2,.hall-cap p,.hall-cap .eyebrow{text-shadow:0 1px 12px rgba(11,36,31,.55)}
+.visit-photo img{object-position:50% 45%}
+@media (min-width:900px){.arch-reveal::after{background:linear-gradient(180deg,rgba(11,36,31,0) 42%,rgba(11,36,31,.6) 64%,rgba(11,36,31,.92) 100%)}}
