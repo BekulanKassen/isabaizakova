@@ -37,14 +37,6 @@ export function initMotion(): void {
     });
   }
 
-  if (document.querySelector('.y85')) {
-    all('.arc').forEach((a) => {
-      const s = parseFloat(a.dataset.speed ?? '1') || 1;
-      gsap.fromTo(a, { y: 60 * s }, { y: -60 * s, ease: 'none', scrollTrigger: { trigger: '.y85', start: 'top bottom', end: 'bottom top', scrub: true } });
-    });
-    gsap.fromTo('.big85', { yPercent: 12, scale: 0.94 }, { yPercent: -6, scale: 1, ease: 'none', scrollTrigger: { trigger: '.y85', start: 'top bottom', end: 'bottom top', scrub: true } });
-  }
-
   const pv = document.getElementById('preview'), list = document.getElementById('events');
   if (pv && list && matchMedia('(hover: hover) and (pointer: fine)').matches) {
     const pimgs = Array.from(pv.querySelectorAll('img'));

@@ -18,9 +18,6 @@ const years = [
 <section class="on-dark" id="tarih" aria-labelledby="tarih-h">
   <Frieze class="band" tone="ochre" />
   <div class="y85">
-    <div class="arc a1" data-speed="0.9"><Image src={img('a-1970s.webp')} alt={t(lang, 'arc1Alt')} width={560} /></div>
-    <div class="arc a2" data-speed="0.5"><Image src={img('a-singer.webp')} alt={t(lang, 'arc2Alt')} width={440} /></div>
-    <div class="arc a3" data-speed="1.2"><Image src={img('a-piano.webp')} alt={t(lang, 'arc3Alt')} width={520} /></div>
     <div class="wrap y85-grid">
       <div class="big85 tnum" aria-hidden="true">85</div>
       <div class="y85-txt">
@@ -29,6 +26,11 @@ const years = [
         <Divider />
         <p>{t(lang, 'y85Text')}</p>
       </div>
+    </div>
+    <div class="wrap y85-photos">
+      <figure class="arc"><Image src={img('a-1970s.webp')} alt={t(lang, 'arc1Alt')} widths={[400, 700]} sizes="(min-width: 900px) 33vw, 100vw" /></figure>
+      <figure class="arc"><Image src={img('a-singer.webp')} alt={t(lang, 'arc2Alt')} widths={[400, 700]} sizes="(min-width: 900px) 33vw, 50vw" /></figure>
+      <figure class="arc"><Image src={img('a-piano.webp')} alt={t(lang, 'arc3Alt')} widths={[400, 700]} sizes="(min-width: 900px) 33vw, 50vw" /></figure>
     </div>
   </div>
   <div class="tl-pin" id="tl">
