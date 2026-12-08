@@ -25,8 +25,9 @@ export function initMotion(): void {
   });
 
   if (document.querySelector('.hall-intro')) {
-    mm.add({ desk: '(min-width: 900px)', mob: '(max-width: 899px)' }, (ctx) => {
-      const d = ctx.conditions!.desk;
+    // Desktop only: on a phone the hall opens as a still arch with its caption below (no pin, no zoomed photo).
+    mm.add({ desk: '(min-width: 900px)' }, () => {
+      const d = true;
       gsap.timeline({ scrollTrigger: { trigger: '.hall-intro', start: 'top top', end: '+=110%', scrub: 0.6, pin: true, anticipatePin: 1 } })
         .fromTo('#arch', { clipPath: d ? 'inset(14% 37% 0% 37% round 999px 999px 0px 0px)' : 'inset(22% 14% 0% 14% round 999px 999px 0px 0px)' }, { clipPath: 'inset(0% 0% 0% 0% round 0px 0px 0px 0px)', ease: 'none', duration: 1 }, 0)
         .fromTo('#arch img', { scale: 1.1 }, { scale: 1, ease: 'none', duration: 1 }, 0)

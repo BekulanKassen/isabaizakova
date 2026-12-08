@@ -629,3 +629,37 @@ h3{font-size:clamp(22px,2.1vw,30px);line-height:1.18}
 .yr p{color:var(--on-stage-2)}
 .tl-head h3{color:var(--gold)}
 .foot-brand em{color:var(--gold)}
+
+/* ============ phone pass (08.12.2026) ============ */
+@media (max-width:899px){
+  /* hero: one screen; the logo already sits in the header */
+  .hero-logo{display:none}
+  .hero-content{padding-block:112px 40px}
+  /* visit */
+  .visit .type-moment{font-size:30px;margin-top:8px}
+  .visit .divider{margin-top:12px}
+  .visit-split{margin-top:28px}
+  /* hall: a still arch, the caption under it, no pin */
+  .hall-intro{height:auto;min-height:0;display:grid}
+  .hall-word{display:none}
+  .arch-reveal{position:relative;inset:auto;aspect-ratio:4/3.4;margin:24px var(--gut-r) 0 var(--gut);border-radius:999px 999px 14px 14px}
+  .arch-reveal::after{background:none}
+  .hall-cap{position:relative;inset:auto;padding:28px 0 48px}
+  .hall-cap .wrap>*{opacity:1!important;transform:none!important;visibility:visible!important}
+  /* hall strip: rows, picture left */
+  .hall-strip{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+  .hall-strip .ch{grid-template-columns:104px minmax(0,1fr);gap:4px 16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .hall-strip .ch-img{grid-row:1/span 2;align-self:start}
+  .hall-strip h3{margin-top:0;font-size:20px}
+  /* history: the year above its text */
+  .yr{grid-template-columns:minmax(0,1fr);gap:8px;padding:24px 0}
+  .yr b{grid-row:auto;font-size:44px}
+  .yr p,.yr .btn,.yr figure{grid-column:1}
+  .yr figure{width:78%}
+  .yr.doc figure{width:52%}
+  .y85{padding-block:72px 32px}
+  .tl-pin{padding-block:8px 72px}
+  /* sections breathe a little less on a phone */
+  .sec{padding-block:64px}
+  .hall-body{padding-block:48px 64px}
+}
