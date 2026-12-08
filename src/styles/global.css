@@ -359,11 +359,11 @@ h3{font-size:clamp(24px,2.2vw,32px);line-height:1.18}
    Ornament: ою-өрнек reduced to geometry (stepped diamonds, the eight-pointed star).
    =================================================================== */
 :root{
-  --lapis:#102A6B; --lapis-2:#18357F; --lapis-3:#0B1F52;
+  --violet:#102A6B; --violet-2:#18357F; --violet-3:#0B1F52;
   --sky:#1EB6CC; --sky-soft:#E3F4F6; --sun:#F4B43A; --garnet:#C0283D; --garnet-2:#A11E31;
   --cream:#F6F2EA;
   --stucco:var(--cream); --paper:#FFFFFF; --ink:#0E1A3D; --ink-2:#3C4766; --ink-3:#545E7C; --line:rgba(14,26,61,.12);
-  --stage:var(--lapis); --stage-2:var(--lapis-2); --on-stage:#FFFFFF; --on-stage-2:rgba(255,255,255,.8); --line-d:rgba(255,255,255,.18);
+  --stage:var(--violet); --stage-2:var(--violet-2); --on-stage:#FFFFFF; --on-stage-2:rgba(255,255,255,.8); --line-d:rgba(255,255,255,.18);
   --seat:var(--garnet); --seat-2:var(--garnet-2); --ochre:var(--sun); --gold:var(--sun); --mint:var(--sky-soft);
   --f-d:"Geologica","Golos Text",system-ui,sans-serif;
   --f-i:"Geologica","Golos Text",system-ui,sans-serif;
@@ -380,16 +380,16 @@ h3{font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.2}
 .btn{font:600 15px/1 var(--f-d);border-radius:14px;letter-spacing:0}
 .btn-seat{background:var(--garnet)}
 .btn-seat:hover{background:var(--garnet-2)}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 var(--f-d);letter-spacing:.08em;text-transform:uppercase;color:var(--lapis);background:var(--sky-soft);padding:8px 12px;border-radius:999px;justify-self:start}
-.hero .eyebrow,.on-dark .eyebrow,.hall-cap .eyebrow{background:var(--sky);color:var(--lapis-3)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 var(--f-d);letter-spacing:.08em;text-transform:uppercase;color:var(--violet);background:var(--sky-soft);padding:8px 12px;border-radius:999px;justify-self:start}
+.hero .eyebrow,.on-dark .eyebrow,.hall-cap .eyebrow{background:var(--sky);color:var(--violet-3)}
 .numeral,.col h3::before{display:none!important;content:none}
 .chip{font-family:var(--f-d);font-weight:500;border-radius:12px}
-.chip[aria-pressed="true"]{background:var(--lapis);border-color:var(--lapis)}
+.chip[aria-pressed="true"]{background:var(--violet);border-color:var(--violet)}
 
 /* ornament */
-.frieze{line-height:0;overflow:hidden;--fz-line:var(--sky);--fz-a:var(--sky);--fz-b:var(--sun);--fz-bg:var(--lapis)}
+.frieze{line-height:0;overflow:hidden;--fz-line:var(--sky);--fz-a:var(--sky);--fz-b:var(--sun);--fz-bg:var(--violet)}
 .frieze svg{display:block}
-.tone-gold,.tone-ochre{background:var(--lapis)}
+.tone-gold,.tone-ochre{background:var(--violet)}
 .frieze.band{padding:12px 0}
 .divider{color:var(--sky);margin-top:20px;line-height:0}
 .divider svg{width:120px;height:40px}
@@ -397,20 +397,20 @@ h3{font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.2}
 
 /* header */
 .head .wrap{height:var(--head-h)}
-.head.solid{background:var(--lapis);color:#fff;box-shadow:none}
+.head.solid{background:var(--violet);color:#fff;box-shadow:none}
 .head::before{background:linear-gradient(180deg,rgba(11,31,82,.7),rgba(11,31,82,0))}
 .brand span{font:700 17px/1.1 var(--f-d);letter-spacing:-.01em}
 .brand small{font:500 11px/1.3 var(--f-t);opacity:.8;text-transform:none;letter-spacing:0}
 .brand svg{color:var(--sun)}
 .nav{font:500 14px/1 var(--f-d);letter-spacing:0;text-transform:none}
-.head.solid .lang a[aria-current="true"] span{color:var(--lapis)}
+.head.solid .lang a[aria-current="true"] span{color:var(--violet)}
 .lang{border-radius:12px}.lang a{border-radius:9px;font-family:var(--f-d)}
 
 /* hero: a lapis poster over the hall */
-.hero{background:var(--lapis)}
+.hero{background:var(--violet)}
 .hero-media::after{background:rgba(16,42,107,.74)}
 .hero-media img{filter:grayscale(.35) contrast(1.05)}
-.hero-star{position:absolute;right:-140px;top:50%;margin-top:-320px;width:640px;height:640px;color:var(--lapis-2);--o-inner:var(--lapis);opacity:.9;z-index:0;pointer-events:none}
+.hero-star{position:absolute;right:-140px;top:50%;margin-top:-320px;width:640px;height:640px;color:var(--violet-2);--o-inner:var(--violet);opacity:.9;z-index:0;pointer-events:none}
 .hero-content{position:relative;z-index:1}
 .hero h1{font-size:clamp(46px,7vw,124px);line-height:.96;letter-spacing:-.035em}
 .hero .h1-line+.h1-line>span{color:var(--sun)}
@@ -425,13 +425,13 @@ h3{font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.2}
 
 /* afisha */
 .month b{font:700 28px/1 var(--f-d)}
-.ev-day{font:800 76px/.85 var(--f-d);letter-spacing:-.04em;color:var(--lapis)}
+.ev-day{font:800 76px/.85 var(--f-d);letter-spacing:-.04em;color:var(--violet)}
 .ev-thumb{border-radius:50%;aspect-ratio:1}
 .ev::before{border-radius:var(--r)}
-.ev-empty{position:relative;display:grid;gap:24px;justify-items:start;text-align:start;grid-template-columns:minmax(0,1fr);background:var(--lapis);color:#fff;border-radius:28px;padding:56px clamp(24px,5vw,64px);border:0;overflow:hidden;max-width:none}
+.ev-empty{position:relative;display:grid;gap:24px;justify-items:start;text-align:start;grid-template-columns:minmax(0,1fr);background:var(--violet);color:#fff;border-radius:28px;padding:56px clamp(24px,5vw,64px);border:0;overflow:hidden;max-width:none}
 .ev-empty p{position:relative;z-index:1;max-width:620px;font:600 clamp(20px,2vw,28px)/1.3 var(--f-d);letter-spacing:-.01em;color:#fff}
 .ev-empty .btn{position:relative;z-index:1;white-space:normal;max-width:100%;padding-block:12px}
-.ev-empty .rosette{position:absolute;right:-60px;bottom:-80px;width:300px;height:300px;color:var(--lapis-2);--o-inner:var(--lapis)}
+.ev-empty .rosette{position:absolute;right:-60px;bottom:-80px;width:300px;height:300px;color:var(--violet-2);--o-inner:var(--violet)}
 .afisha-foot{color:var(--ink-3)}
 
 /* ensembles */
@@ -440,8 +440,8 @@ h3{font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.2}
 .col h3{margin-top:4px}
 
 /* hall */
-.hall-intro{background:var(--lapis-3)}
-.hall-word{font:800 clamp(120px,30vw,460px)/1 var(--f-d);color:var(--lapis);letter-spacing:-.05em}
+.hall-intro{background:var(--violet-3)}
+.hall-word{font:800 clamp(120px,30vw,460px)/1 var(--f-d);color:var(--violet);letter-spacing:-.05em}
 .arch-reveal::after{background:linear-gradient(180deg,rgba(11,31,82,0) 35%,rgba(11,31,82,.9) 100%),linear-gradient(90deg,rgba(11,31,82,.75) 0%,rgba(11,31,82,.2) 55%,rgba(11,31,82,0) 75%)}
 .ch-stage{padding-top:0}
 .ch-frame{border-radius:32px}
@@ -452,37 +452,37 @@ h3{font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.2}
 .seats b{font:800 44px/1.05 var(--f-d);color:var(--garnet);letter-spacing:-.03em}
 
 /* 85: a sun-gold poster */
-#tarih{background:var(--sun);color:var(--lapis-3)}
-#tarih .tone-ochre{background:var(--lapis)}
+#tarih{background:var(--sun);color:var(--violet-3)}
+#tarih .tone-ochre{background:var(--violet)}
 #tarih .y85-txt p,#tarih .yr p{color:#3A2E12}
-.big85{font:800 clamp(200px,32vw,520px)/.8 var(--f-d);color:var(--lapis);letter-spacing:-.06em}
-.y85-txt h2{color:var(--lapis-3)}
-#tarih .divider{color:var(--lapis)}
+.big85{font:800 clamp(200px,32vw,520px)/.8 var(--f-d);color:var(--violet);letter-spacing:-.06em}
+.y85-txt h2{color:var(--violet-3)}
+#tarih .divider{color:var(--violet)}
 .arc{border-radius:20px;filter:grayscale(1) contrast(1.1);opacity:1}
-.yr b{font:800 clamp(48px,4.4vw,68px)/.9 var(--f-d);color:var(--lapis);letter-spacing:-.04em}
+.yr b{font:800 clamp(48px,4.4vw,68px)/.9 var(--f-d);color:var(--violet);letter-spacing:-.04em}
 .yr figure{border-radius:16px}
 .tl-prog{background:rgba(11,31,82,.2)}
 .tl-prog i{background:var(--garnet)}
-#tarih .btn-line{color:var(--lapis-3);border-color:var(--lapis-3)}
-#tarih .btn-line:hover{background:var(--lapis-3);color:#fff}
-#tarih :focus-visible{outline-color:var(--lapis)}
+#tarih .btn-line{color:var(--violet-3);border-color:var(--violet-3)}
+#tarih .btn-line:hover{background:var(--violet-3);color:#fff}
+#tarih :focus-visible{outline-color:var(--violet)}
 
 /* news */
 .post-media{border-radius:var(--r)}
 .post time{font:600 13px/1 var(--f-d);color:var(--garnet)}
 .projects{border-top:0;padding:28px;background:var(--sky-soft);border-radius:var(--r)}
 .projects .eyebrow{background:var(--paper)}
-.projects li{font:700 clamp(20px,2vw,30px)/1.2 var(--f-d);font-style:normal;letter-spacing:-.01em;color:var(--lapis)}
+.projects li{font:700 clamp(20px,2vw,30px)/1.2 var(--f-d);font-style:normal;letter-spacing:-.01em;color:var(--violet)}
 
 /* visit */
 .visit{background:var(--sky-soft)}
 .card{border-radius:var(--r)}
 .card h3{font-size:clamp(22px,2vw,28px)}
-.card.buy{background:var(--lapis)}
+.card.buy{background:var(--violet)}
 .map-arch{border-radius:999px 999px 16px 16px}
 
 /* footer */
-.foot{padding-top:0;background:var(--lapis)}
+.foot{padding-top:0;background:var(--violet)}
 .foot>.frieze{margin-bottom:72px}
 .foot-brand{font:800 clamp(28px,3vw,42px)/1.05 var(--f-d);letter-spacing:-.02em}
 .foot-brand em{font-style:normal;color:var(--sun)}
@@ -502,3 +502,19 @@ h3{font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.2}
 @media (max-width:359px){.hero h1{font-size:38px}}
 .hero-star{width:560px;height:560px;right:-220px;margin-top:-300px;opacity:.75}
 .divider svg{width:84px;height:24px}
+
+/* Violet as the main colour (client, 08.12.2026). Buttons: bright violet on light grounds, sun gold on violet. */
+:root{
+  --violet:#2E1765; --violet-2:#3D2185; --violet-3:#1F0E47;
+  --garnet:#7A3FE0; --garnet-2:#6330C2;
+  --sky-soft:#EEE8FB;
+  --ink:#1C1238; --ink-2:#463C63; --ink-3:#5B5278; --line:rgba(28,18,56,.12);
+}
+.hero-media::after{background:rgba(46,23,101,.76)}
+.head::before{background:linear-gradient(180deg,rgba(31,14,71,.7),rgba(31,14,71,0))}
+.arch-reveal::after{background:linear-gradient(180deg,rgba(31,14,71,0) 35%,rgba(31,14,71,.9) 100%),linear-gradient(90deg,rgba(31,14,71,.75) 0%,rgba(31,14,71,.2) 55%,rgba(31,14,71,0) 75%)}
+.head .btn-seat,.menu .btn-seat,.hero .btn-seat,.card.buy .btn-seat,.ev-empty .btn-seat,.on-dark:not(#tarih) .btn-seat{background:var(--sun);color:var(--violet-3)}
+.head .btn-seat:hover,.menu .btn-seat:hover,.hero .btn-seat:hover,.card.buy .btn-seat:hover,.ev-empty .btn-seat:hover{background:#FFC857}
+.next .btn-seat{background:var(--garnet);color:#fff}
+.hero .eyebrow,.on-dark .eyebrow,.hall-cap .eyebrow{background:var(--sky);color:var(--violet-3)}
+#tarih .divider path:nth-child(2){fill:var(--violet)}
