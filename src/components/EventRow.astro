@@ -11,7 +11,7 @@ const { lang, event: e, index } = Astro.props;
 <li class="ev" data-g={e.genres.join(' ')} data-date={e.date} data-img={index}>
   <span class="ev-day tnum">{e.date.slice(8)}</span>
   <span class="ev-when"><b>{weekday(e.date, lang)}</b>{e.time}</span>
-  <span class="ev-thumb"><Image src={img(e.image)} alt="" width={152} /></span>
+  <span class="ev-thumb"><Image src={img(e.image)} alt="" width={152} quality={88} /></span>
   <div class="ev-t">
     <h3>{e.title[lang]}</h3>
     <p>{e.ensemble[lang]}{e.sample && <span class="sample-mark"> · {t(lang, 'sampleMark')}</span>}</p>

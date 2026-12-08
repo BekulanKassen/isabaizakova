@@ -29,9 +29,8 @@ export function initMotion(): void {
     mm.add({ desk: '(min-width: 900px)' }, () => {
       const d = true;
       gsap.timeline({ scrollTrigger: { trigger: '.hall-intro', start: 'top top', end: '+=110%', scrub: 0.6, pin: true, anticipatePin: 1 } })
-        .fromTo('#arch', { clipPath: d ? 'inset(14% 37% 0% 37% round 999px 999px 0px 0px)' : 'inset(22% 14% 0% 14% round 999px 999px 0px 0px)' }, { clipPath: 'inset(0% 0% 0% 0% round 0px 0px 0px 0px)', ease: 'none', duration: 1 }, 0)
+        .fromTo('#arch', { clipPath: d ? 'inset(10% 21% 0% 21% round 999px 999px 0px 0px)' : 'inset(22% 14% 0% 14% round 999px 999px 0px 0px)' }, { clipPath: 'inset(0% 0% 0% 0% round 0px 0px 0px 0px)', ease: 'none', duration: 1 }, 0)
         .fromTo('#arch img', { scale: 1.04 }, { scale: 1, ease: 'none', duration: 1 }, 0)
-        .fromTo('.hall-word', { scale: 1 }, { scale: 0.86, ease: 'none', duration: 1 }, 0)
         .fromTo('.hall-cap .wrap>*', { y: 40, autoAlpha: 0 }, { y: 0, autoAlpha: 1, stagger: 0.06, duration: 0.35, ease: 'power2.out' }, 0.7);
 
     });

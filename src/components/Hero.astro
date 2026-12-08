@@ -10,7 +10,7 @@ interface Props { lang: Lang; next?: Event }
 const { lang, next } = Astro.props;
 ---
 <section class="hero" id="top" aria-labelledby="h1">
-  <div class="hero-media"><Image src={img('hero.webp')} alt={t(lang, 'heroImgAlt')} widths={[800, 1200, 1600]} sizes="100vw" loading="eager" fetchpriority="high" /></div>
+  <div class="hero-media"><Image src={img('hero.webp')} alt={t(lang, 'heroImgAlt')} widths={[800, 1200, 1600]} sizes="100vw" loading="eager" fetchpriority="high" quality={88} /></div>
   <div class="wrap hero-content">
     <div class="hero-grid">
       <div>

@@ -29,9 +29,9 @@ const years = [
       </div>
     </div>
     <div class="wrap y85-photos">
-      <figure class="arc"><Image src={img('a-1970s.webp')} alt={t(lang, 'arc1Alt')} widths={[400, 700]} sizes="(min-width: 900px) 33vw, 100vw" /></figure>
-      <figure class="arc"><Image src={img('a-singer.webp')} alt={t(lang, 'arc2Alt')} widths={[400, 700]} sizes="(min-width: 900px) 33vw, 50vw" /></figure>
-      <figure class="arc"><Image src={img('a-piano.webp')} alt={t(lang, 'arc3Alt')} widths={[400, 700]} sizes="(min-width: 900px) 33vw, 50vw" /></figure>
+      <figure class="arc"><Image src={img('a-1970s.webp')} alt={t(lang, 'arc1Alt')} widths={[400, 700]} sizes="(min-width: 900px) 33vw, 100vw" quality={88} /></figure>
+      <figure class="arc"><Image src={img('a-singer.webp')} alt={t(lang, 'arc2Alt')} widths={[400, 700]} sizes="(min-width: 900px) 33vw, 50vw" quality={88} /></figure>
+      <figure class="arc"><Image src={img('a-piano.webp')} alt={t(lang, 'arc3Alt')} widths={[400, 700]} sizes="(min-width: 900px) 33vw, 50vw" quality={88} /></figure>
     </div>
   </div>
   <div class="tl-pin" id="tl">
@@ -42,7 +42,7 @@ const years = [
       {years.map((m) => (
         <div class:list={['yr', { doc: 'doc' in m }]}>
           {'image' in m
-            ? <figure><Image src={img(m.image)} alt={t(lang, m.alt)} widths={[400, 700]} sizes="(min-width: 900px) 30vw, 100vw" /></figure>
+            ? <figure><Image src={img(m.image)} alt={t(lang, m.alt)} widths={[400, 700]} sizes="(min-width: 900px) 30vw, 100vw" quality={88} /></figure>
             : <div class="yr-orn" aria-hidden="true"><Rosette size={88} /></div>}
           <b class="tnum">{m.y}</b>
           <p>{t(lang, m.text)}</p>

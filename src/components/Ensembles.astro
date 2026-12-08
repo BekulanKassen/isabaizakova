@@ -21,7 +21,7 @@ const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
     <div class="ens-pair">
       {pair.map((e, i) => (
         <article class="col col-pair">
-          <div class="col-media ens-frame"><div class="col-zoom"><Image src={img(e.image)} alt={e.alt[lang]} widths={[600, 1000]} sizes="(min-width: 900px) 50vw, 100vw" /></div></div>
+          <div class="col-media ens-frame"><div class="col-zoom"><Image src={img(e.image)} alt={e.alt[lang]} widths={[600, 1000]} sizes="(min-width: 900px) 50vw, 100vw" quality={88} /></div></div>
           <span class="ens-n">{roman[i]}</span>
           <h3>{e.name[lang]}</h3>
           <p>{e.lead[lang]}</p>
@@ -31,7 +31,7 @@ const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
     <div class="ens-grid">
       {rest.map((e, i) => (
         <article class="col ens-card">
-          <div class="ens-photo"><Image src={img(e.image)} alt={e.alt[lang]} widths={[400, 700]} sizes="(min-width: 900px) 30vw, 104px" /></div>
+          <div class="ens-photo"><Image src={img(e.image)} alt={e.alt[lang]} widths={[400, 700]} sizes="(min-width: 900px) 30vw, 104px" quality={88} /></div>
           <div class="ens-text">
             <span class="ens-n">{roman[i + 2]}</span>
             <h3>{e.name[lang]}</h3>

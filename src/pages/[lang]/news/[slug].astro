@@ -23,7 +23,7 @@ const paragraphs = item.body![lang].split(/\n\s*\n/).map((p) => p.trim()).filter
     <article class="wrap article">
       <time class="eyebrow" datetime={item.date}>{dayMonth(item.date, lang)} {item.date.slice(0, 4)}</time>
       <h1>{item.title[lang]}</h1>
-      <div class="article-media"><Image src={img(item.image)} alt="" widths={[720, 1200]} sizes="(min-width: 900px) 820px, 100vw" /></div>
+      <div class="article-media"><Image src={img(item.image)} alt="" widths={[720, 1200]} sizes="(min-width: 900px) 820px, 100vw" quality={88} /></div>
       {paragraphs.map((p) => <p>{p}</p>)}
       <a class="link" href={`/${lang}/#news`}><span>{t(lang, 'newsTitle')}</span><Arrow /></a>
     </article>
