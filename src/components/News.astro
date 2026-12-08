@@ -14,14 +14,16 @@ const projects = ['Самға', 'Тағылым', 'Ән аманат', 'Алты
     <div class="sec-head">
       <div><span class="numeral">VI</span><h2 id="news-h">{t(lang, 'newsTitle')}</h2><Divider /></div>
     </div>
-    <div class="news">
-      {news.slice(0, 3).map((n) => {
+    <div class="news news-paper">
+      {news.slice(0, 6).map((n, i) => {
         const Tag = n.body ? 'a' : 'article';
         return (
-          <Tag class="post" href={n.body ? `/${lang}/news/${n.id}/` : undefined}>
-            <div class="post-media"><Image src={img(n.image)} alt="" width={720} /></div>
-            <time datetime={n.date}>{dayMonth(n.date, lang)} {n.date.slice(0, 4)}</time>
-            <h3>{n.title[lang]}</h3>
+          <Tag class:list={['post', { 'post-lead': i === 0 }]} href={n.body ? `/${lang}/news/${n.id}/` : undefined}>
+            <div class="post-media"><Image src={img(n.image)} alt="" widths={i === 0 ? [700, 1100] : [300, 500]} sizes={i === 0 ? '(min-width: 900px) 55vw, 100vw' : '160px'} /></div>
+            <div class="post-text">
+              <time datetime={n.date}>{dayMonth(n.date, lang)} {n.date.slice(0, 4)}</time>
+              <h3>{n.title[lang]}</h3>
+            </div>
           </Tag>
         );
       })}
