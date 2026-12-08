@@ -1,5 +1,6 @@
 ---
 import Frieze from './Frieze.astro';
+import Rosette from './Rosette.astro';
 import { Image } from 'astro:assets';
 import Arrow from './Arrow.astro';
 import NextConcert from './NextConcert.astro';
@@ -11,6 +12,7 @@ const { lang, next } = Astro.props;
 ---
 <section class="hero" id="top" aria-labelledby="h1">
   <div class="hero-media"><Image src={img('hero.webp')} alt={t(lang, 'heroImgAlt')} widths={[800, 1200, 1600]} sizes="100vw" loading="eager" fetchpriority="high" /></div>
+  <Rosette class="hero-star" size={640} />
   <div class="wrap hero-content">
     <div class:list={['hero-grid', { solo: !next }]}>
       <div>

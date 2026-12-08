@@ -1,21 +1,21 @@
 ---
-// A band of ornament across the full width: beads (classical astragal), ram's horns, double rule.
-// The pattern lives inside this svg so its currentColor follows the band's tone.
+// A band of geometric ornament across the full width: stepped diamonds in sky and sun between two rules.
+// The pattern lives inside this svg so its colours follow the band's CSS variables.
 interface Props { tone?: 'gold' | 'seat' | 'ochre'; class?: string }
 const { tone = 'gold', class: cls } = Astro.props;
 const id = `fz-${Math.random().toString(36).slice(2, 9)}`;
-const beads = Array.from({ length: 8 }, (_, i) => 4 + i * 8);
 ---
 <div class:list={['frieze', `tone-${tone}`, cls]} aria-hidden="true">
-  <svg width="100%" height="52">
+  <svg width="100%" height="40">
     <defs>
-      <pattern id={id} width="64" height="52" patternUnits="userSpaceOnUse">
-        <g fill="currentColor">{beads.map((x) => <circle cx={x} cy="4" r="1.5" />)}</g>
-        <path d="M0 10.5H64M0 45.5H64M0 49.5H64" stroke="currentColor" stroke-width="1" />
-        <use href="#o-pair" transform="translate(32,38) scale(1.05)" />
-        <path d="M0 26 l4 4 -4 4 -4 -4z M64 26 l4 4 -4 4 -4 -4z" fill="currentColor" />
+      <pattern id={id} width="56" height="40" patternUnits="userSpaceOnUse">
+        <path d="M0 2H56M0 38H56" stroke="var(--fz-line)" stroke-width="2" />
+        <path d="M14 8 L26 20 L14 32 L2 20 Z" fill="var(--fz-a)" />
+        <path d="M14 14 L20 20 L14 26 L8 20 Z" fill="var(--fz-bg)" />
+        <path d="M42 14 L48 20 L42 26 L36 20 Z" fill="var(--fz-b)" />
+        <path d="M30 10 V16 H36 M54 24 V30 H48" fill="none" stroke="var(--fz-b)" stroke-width="2.4" />
       </pattern>
     </defs>
-    <rect width="100%" height="52" fill={`url(#${id})`} />
+    <rect width="100%" height="40" fill={`url(#${id})`} />
   </svg>
 </div>
