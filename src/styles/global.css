@@ -51,7 +51,7 @@ a:hover>.arrow,button:hover>.arrow{transform:translateX(3px)}
 
 /* ============ header ============ */
 .head{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);z-index:50;color:var(--on-stage);transition:background-color .3s var(--ease),color .3s var(--ease),box-shadow .3s var(--ease)}
-.head::before{content:"";position:absolute;inset:0 0 -40px;background:linear-gradient(180deg,rgba(14,21,20,.6),rgba(14,21,20,0));pointer-events:none;transition:opacity .3s var(--ease);z-index:-1}
+.head::before{content:"";position:absolute;inset:0 0 -40px;background:linear-gradient(180deg,rgba(11,36,31,.6),rgba(11,36,31,0));pointer-events:none;transition:opacity .3s var(--ease);z-index:-1}
 .head.solid::before{opacity:0}
 .head.solid{background:var(--stucco);color:var(--ink);box-shadow:0 1px 0 var(--line)}
 .head .wrap{display:flex;align-items:center;gap:28px;height:var(--head-h)}
@@ -80,7 +80,7 @@ a:hover>.arrow,button:hover>.arrow{transform:translateX(3px)}
 .hero{position:relative;min-height:max(640px,min(100svh,980px));display:grid;align-items:end;background:var(--stage);color:var(--on-stage);overflow:hidden;isolation:isolate}
 .hero-media{position:absolute;inset:0;z-index:-1;overflow:hidden}
 .hero-media img{width:100%;height:118%;object-fit:cover;object-position:50% 40%;position:absolute;top:-9%;left:0}
-.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,21,20,.6) 0%,rgba(14,21,20,.15) 26%,rgba(14,21,20,.35) 52%,rgba(14,21,20,.94) 88%,var(--stage) 100%),linear-gradient(90deg,rgba(14,21,20,.62) 0%,rgba(14,21,20,.25) 45%,rgba(14,21,20,0) 70%)}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,36,31,.6) 0%,rgba(11,36,31,.15) 26%,rgba(11,36,31,.35) 52%,rgba(11,36,31,.94) 88%,var(--stage) 100%),linear-gradient(90deg,rgba(11,36,31,.62) 0%,rgba(11,36,31,.25) 45%,rgba(11,36,31,0) 70%)}
 .hero-content{padding-block:140px 40px;display:grid;gap:32px}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:48px;align-items:end}
 .hero h1{font-size:clamp(46px,6.6vw,112px);line-height:1}
@@ -109,7 +109,7 @@ h3{font-size:clamp(24px,2.2vw,32px);line-height:1.18}
   .hero-content{padding-block:120px 28px;gap:24px}
   .hero-grid{grid-template-columns:1fr;gap:28px}
   .hero-lead{font-size:17px}
-  .hero-media::after{background:linear-gradient(180deg,rgba(14,21,20,.72) 0%,rgba(14,21,20,.6) 40%,rgba(14,21,20,.92) 80%,var(--stage) 100%)}
+  .hero-media::after{background:linear-gradient(180deg,rgba(11,36,31,.72) 0%,rgba(11,36,31,.6) 40%,rgba(11,36,31,.92) 80%,var(--stage) 100%)}
   .next-date b{font-size:44px}
   .brand small{white-space:nowrap}.head .wrap{gap:12px}
   .hero-ctas .btn{flex:1 1 160px}
@@ -144,7 +144,7 @@ h3{font-size:clamp(24px,2.2vw,32px);line-height:1.18}
 .ev .btn{position:relative;z-index:1}
 .ev-empty{padding:32px 12px;color:var(--ink-2)}
 .afisha-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:28px;color:var(--ink-2);font-size:15px}
-.preview{position:fixed;left:0;top:0;width:300px;aspect-ratio:4/5;border-radius:999px 999px 14px 14px;overflow:hidden;pointer-events:none;z-index:40;opacity:0;visibility:hidden;box-shadow:0 30px 60px -20px rgba(14,21,20,.45)}
+.preview{position:fixed;left:0;top:0;width:300px;aspect-ratio:4/5;border-radius:999px 999px 14px 14px;overflow:hidden;pointer-events:none;z-index:40;opacity:0;visibility:hidden;box-shadow:0 30px 60px -20px rgba(11,36,31,.45)}
 .preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s ease}
 .preview img.on{opacity:1}
 @media (max-width:899px){
@@ -187,8 +187,8 @@ h3{font-size:clamp(24px,2.2vw,32px);line-height:1.18}
 .hall-word{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--f-d);font-size:clamp(120px,30vw,460px);line-height:1;color:#1F2B29;letter-spacing:-.02em;user-select:none}
 .arch-reveal{position:absolute;inset:0;overflow:hidden}
 .arch-reveal img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
-.arch-reveal::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,21,20,0) 40%,rgba(14,21,20,.85) 100%),linear-gradient(90deg,rgba(14,21,20,.78) 0%,rgba(14,21,20,.35) 48%,rgba(14,21,20,0) 72%)}
-@media (max-width:899px){.arch-reveal::after{background:linear-gradient(180deg,rgba(14,21,20,0) 25%,rgba(14,21,20,.8) 55%,rgba(14,21,20,.94) 100%)}}
+.arch-reveal::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,36,31,0) 40%,rgba(11,36,31,.85) 100%),linear-gradient(90deg,rgba(11,36,31,.78) 0%,rgba(11,36,31,.35) 48%,rgba(11,36,31,0) 72%)}
+@media (max-width:899px){.arch-reveal::after{background:linear-gradient(180deg,rgba(11,36,31,0) 25%,rgba(11,36,31,.8) 55%,rgba(11,36,31,.94) 100%)}}
 .hall-cap{position:absolute;left:0;right:0;bottom:0;padding-bottom:56px;z-index:2}
 @media (max-width:899px){.hall-cap{padding-bottom:96px}}
 .hall-cap h2{max-width:16ch}
@@ -590,3 +590,42 @@ h3{font-size:clamp(22px,2.1vw,30px);line-height:1.18}
 .ens-pair .col h3::before,.ens-list .col h3::before{content:none;display:none}
 .col-pair .ens-n{margin-top:6px}
 .type-moment{font-style:italic;color:var(--seat);font-size:clamp(34px,4.6vw,72px)}
+
+/* ===================================================================
+   Палитра «малахит, бархат, золото» (08.12.2026): the stage turns deep malachite
+   (the foyer's green panels taken to night), the seats' velvet bordeaux becomes the second
+   rich ground, gold stays the ornament, the light pages turn to warm ivory.
+   =================================================================== */
+:root{
+  --stage:#0F2A25; --stage-2:#16362F; --on-stage:#F3EEE2; --on-stage-2:rgba(243,238,226,.74); --line-d:rgba(243,238,226,.16);
+  --stucco:#F4EFE4; --paper:#FBF8F1; --mint:#E2E8DB; --ink:#17211E; --ink-2:#47504C; --ink-3:#5A615D; --line:rgba(23,33,30,.12);
+  --seat:#8E1B2C; --seat-2:#741524; --velvet:#5C1220; --velvet-2:#6E1828;
+  --gold:#D2AE66; --gold-line:rgba(210,174,102,.72);
+}
+.hall-word{color:#173A33}
+.hall-intro{background:var(--stage)}
+.head.solid{background:var(--stucco)}
+
+/* the close: velvet bordeaux with gold, like the hall's curtain */
+.close-band{background:var(--velvet);color:var(--on-stage)}
+.close-band .rosette{color:var(--gold)}
+.close-band h2{color:var(--gold)}
+.close-band p{color:var(--on-stage-2)}
+.close-band .btn-ink{border-color:var(--gold);color:var(--gold)}
+.close-band .btn-ink:hover{background:var(--gold);color:var(--velvet)}
+.close-band :focus-visible{outline-color:var(--gold)}
+
+/* the visit panel and the buy card: sage and malachite in pair */
+.visit-panel{background:var(--mint);border:1px solid rgba(15,42,37,.08)}
+.card.buy{background:var(--stage)}
+
+/* the ensembles' band on paper, the afisha on ivory: two light tones in turn */
+.cols-sec{background:var(--paper)}
+#news{background:var(--paper)}
+
+/* gold carries more of the dark grounds */
+.on-dark h2,.hall-cap h2{color:var(--on-stage)}
+.y85-txt h2{color:var(--gold)}
+.yr p{color:var(--on-stage-2)}
+.tl-head h3{color:var(--gold)}
+.foot-brand em{color:var(--gold)}
