@@ -1,17 +1,25 @@
 ---
-import Rosette from './Rosette.astro';
+// The place: the arch opens on the facade (the page's moment), then the hall's figures
+// and a strip of four square details (taste-skill `strip`): foyer, stucco, chandelier, seats.
 import { Image } from 'astro:assets';
 import { t, type Lang, type UiKey } from '../i18n/ui';
 import { img } from '../lib/images';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const chapters = [
-  { image: 'foyer.webp', n: 0, eyebrow: '181,5 м²' },
+  { image: 'foyer.webp', n: 0 },
   { image: 'stucco.webp', n: 1 },
   { image: 'chandelier.webp', n: 2 },
   { image: 'seats.webp', n: 3 },
 ] as const;
 const k = (n: number, s: string) => `ch${n}${s}` as UiKey;
+const figures = [
+  { v: '1963', k: 'hallOpened' },
+  { v: '428', k: 'factSeats' },
+  { v: '8 × 8 м', k: 'factStage' },
+  { v: '8,7 м', k: 'hallHeight' },
+  { v: '181,5 м²', k: 'hallFoyer' },
+] as const;
 ---
 <section id="zal" aria-labelledby="zal-h">
   <div class="hall-intro">
@@ -19,33 +27,23 @@ const k = (n: number, s: string) => `ch${n}${s}` as UiKey;
     <div class="arch-reveal" id="arch"><Image src={img('facade.webp')} alt={t(lang, 'hallFacadeAlt')} widths={[800, 1400]} sizes="100vw" /></div>
     <div class="hall-cap on-dark" style="background:transparent">
       <div class="wrap">
-        <span class="numeral">III</span>
+        <span class="numeral">IV</span>
         <p class="eyebrow">{t(lang, 'hallEyebrow')}</p>
         <h2 id="zal-h" style="margin-top:12px">{t(lang, 'hallTitle')}</h2>
         <p>{t(lang, 'hallLead')}</p>
       </div>
     </div>
   </div>
-  <div class="wrap chapters">
-    <div class="ch-stage" aria-hidden="true">
-      <Rosette class="keystone" size={60} />
-      <div class="ch-frame" id="chframe">
-        {chapters.map((c, i) => <Image class={i === 0 ? 'on' : undefined} src={img(c.image)} alt="" width={900} />)}
-      </div>
-    </div>
-    <div class="ch-list">
+  <div class="wrap hall-body">
+    <dl class="hall-figures">
+      {figures.map((f) => <div><dt class="tnum">{f.v}</dt><dd>{t(lang, f.k)}</dd></div>)}
+    </dl>
+    <div class="hall-strip">
       {chapters.map((c) => (
         <div class="ch" data-i={c.n}>
-          <div class="ch-img"><Image src={img(c.image)} alt={t(lang, k(c.n, 'Alt'))} width={800} /></div>
-          {'eyebrow' in c && <span class="eyebrow tnum">{c.eyebrow}</span>}
+          <div class="ch-img"><Image src={img(c.image)} alt={t(lang, k(c.n, 'Alt'))} widths={[400, 700]} sizes="(min-width: 900px) 25vw, 50vw" /></div>
           <h3>{t(lang, k(c.n, 'Title'))}</h3>
           <p>{t(lang, k(c.n, 'Text'))}</p>
-          {c.n === 3 && (
-            <div class="seats">
-              <div><b class="tnum">234</b><span>{t(lang, 'stalls')}</span></div>
-              <div><b class="tnum">194</b><span>{t(lang, 'amphi')}</span></div>
-            </div>
-          )}
         </div>
       ))}
     </div>

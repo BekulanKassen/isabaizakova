@@ -10,6 +10,7 @@ import History85 from '../../components/History85.astro';
 import News from '../../components/News.astro';
 import Visit from '../../components/Visit.astro';
 import Footer from '../../components/Footer.astro';
+import CloseBand from '../../components/CloseBand.astro';
 import { LANGS, t, type Lang } from '../../i18n/ui';
 import { buildToday, events } from '../../lib/data';
 import { nextConcert, upcoming } from '../../lib/afisha';
@@ -26,12 +27,13 @@ const HOME_LIMIT = 7;
   <Header lang={lang} path={path} home />
   <main id="main">
     <Hero lang={lang} next={nextConcert(events, buildToday)} />
+    <Visit lang={lang} />
     <Afisha lang={lang} events={soon.slice(0, HOME_LIMIT)} more={soon.length > HOME_LIMIT} />
     <Ensembles lang={lang} />
     <Hall lang={lang} />
     <History85 lang={lang} />
     <News lang={lang} />
-    <Visit lang={lang} />
+    <CloseBand lang={lang} />
   </main>
   <Footer lang={lang} home />
   <ActionBar lang={lang} home />

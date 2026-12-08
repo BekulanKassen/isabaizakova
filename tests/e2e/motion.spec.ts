@@ -19,7 +19,7 @@ test('desktop: the arch opens as you scroll and nothing logs errors', async ({ b
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
   await page.goto('/kk/');
   await expect(page.locator('html')).toHaveAttribute('data-gsap-ready', '');
-  await expect(page.locator('#tl')).toHaveClass(/tl-h/);
+  await expect(page.locator('#tl')).not.toHaveClass(/tl-h/);
   const top = await page.locator('.hall-intro').evaluate((el) => el.getBoundingClientRect().top + scrollY);
   await page.evaluate((y) => scrollTo(0, y + 10), top);
   await page.waitForTimeout(800);

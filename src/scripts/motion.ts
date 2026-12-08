@@ -33,15 +33,6 @@ export function initMotion(): void {
         .fromTo('.hall-word', { scale: 1 }, { scale: 0.86, ease: 'none', duration: 1 }, 0)
         .fromTo('.hall-cap .wrap>*', { y: 40, autoAlpha: 0 }, { y: 0, autoAlpha: 1, stagger: 0.06, duration: 0.35, ease: 'power2.out' }, 0.7);
 
-      if (d) {
-        const track = document.getElementById('track')!, tl = document.getElementById('tl')!;
-        tl.classList.add('tl-h');
-        const dist = () => Math.max(0, track.scrollWidth - innerWidth);
-        gsap.timeline({ scrollTrigger: { trigger: '#tl', start: 'top top+=72', end: () => '+=' + dist(), scrub: 0.5, pin: true, anticipatePin: 1, invalidateOnRefresh: true } })
-          .to(track, { x: () => -dist(), ease: 'none' }, 0)
-          .fromTo('#tlbar', { scaleX: 0.08 }, { scaleX: 1, ease: 'none' }, 0);
-        return () => tl.classList.remove('tl-h');
-      }
     });
   }
 

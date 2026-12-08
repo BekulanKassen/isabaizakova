@@ -26,12 +26,6 @@ const { lang, next } = Astro.props;
       </div>
       {next ? <NextConcert lang={lang} event={next} /> : <div class="hero-logo" data-in><Image src={img('logo-85.jpg')} alt={t(lang, 'logoAlt')} width={798} widths={[400, 798]} sizes="(min-width: 900px) 420px, 80vw" /></div>}
     </div>
-    <div class="facts" data-in>
-      <div><b class="tnum">1941</b><span>{t(lang, 'factFounded')}</span></div>
-      <div><b class="tnum">428</b><span>{t(lang, 'factSeats')}</span></div>
-      <div><b class="tnum">8</b><span>{t(lang, 'factEnsembles')}</span></div>
-      <div><b class="tnum">8 × 8 м</b><span>{t(lang, 'factStage')}</span></div>
-    </div>
   </div>
 </section>
 <Frieze class="band" tone="gold" />

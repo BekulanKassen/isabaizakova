@@ -1,0 +1,16 @@
+---
+// The close on the brand band (taste-skill `colour-band`): the facade ochre, one line, the main action.
+import Arrow from './Arrow.astro';
+import Rosette from './Rosette.astro';
+import { t, TICKETON, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+<section class="close-band" aria-labelledby="close-h">
+  <div class="wrap close-inner">
+    <Rosette size={72} />
+    <h2 id="close-h">{t(lang, 'closeTitle')}</h2>
+    <p>{t(lang, 'closeLead')}</p>
+    <a class="btn btn-ink" href={TICKETON} target="_blank" rel="noopener"><span>{t(lang, 'buyOnTicketon')}</span><Arrow /></a>
+  </div>
+</section>

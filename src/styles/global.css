@@ -495,3 +495,98 @@ h3{font-size:clamp(22px,2.1vw,30px);line-height:1.18}
   .brand-logo{height:38px}
   .hero-logo{justify-self:start;width:min(100%,240px);order:2}
 }
+
+/* ===================================================================
+   Постановка (taste-skill place plan, dealt: visit on screen two with the address set large,
+   the offer as a `pair`, the hall as a `strip`, the close on the brand band, footer columns).
+   =================================================================== */
+/* visit */
+.visit{background:var(--stucco)}
+.type-moment{font:400 clamp(40px,6vw,92px)/1.04 var(--f-d);margin:12px 0 0;letter-spacing:-.01em}
+.type-moment a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease)}
+.type-moment a:hover{background-size:100% 2px}
+.visit-split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;margin-top:40px;align-items:stretch}
+.visit-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;background:var(--mint);padding:40px;border-radius:16px}
+.visit-col{display:grid;gap:14px;align-content:start}
+.visit-col p{color:var(--ink-2)}
+.visit-col .btn{justify-self:start;margin-top:6px}
+.visit-col.card{background:transparent;padding:0;border-radius:0}
+.visit-photo{aspect-ratio:auto;min-height:360px;height:100%}
+.visit-photo img{width:100%;height:100%;object-fit:cover}
+
+/* ensembles: a pair, then the programme */
+.ens-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.col-pair .col-media,.col.col-pair .col-media{aspect-ratio:4/3;height:auto}
+.ens-n{display:block;font-family:var(--f-i);color:var(--seat);letter-spacing:.06em;font-size:16px;text-transform:uppercase}
+.on-dark .ens-n{color:var(--gold)}
+.ens-list{list-style:none;margin:56px 0 0;padding:0;border-top:1px solid var(--line)}
+.col-row{display:grid;grid-template-columns:72px minmax(0,1.1fr) minmax(0,1fr) 88px;gap:24px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.col-row h3{font-size:clamp(22px,2vw,28px)}
+.col-row p{color:var(--ink-3);font-size:15px}
+.ens-thumb{position:relative;width:88px;aspect-ratio:4/5;border-radius:999px 999px 8px 8px;overflow:hidden;background:var(--mint)}
+.ens-thumb img{width:100%;height:100%;object-fit:cover}
+.ens-thumb::after{content:"";position:absolute;inset:4px;border:1px solid var(--gold-line);border-radius:inherit;pointer-events:none}
+
+/* hall: figures, then the strip */
+.hall-body{padding-block:96px 120px}
+.hall-figures{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:0 0 64px;padding:0}
+.hall-figures div{padding:4px 20px;border-left:1px solid var(--line)}
+.hall-figures div:first-child{padding-left:0;border-left:0}
+.hall-figures dt{font:400 clamp(32px,3.2vw,48px)/1 var(--f-d);color:var(--seat)}
+.hall-figures dd{margin:8px 0 0;font-size:14px;color:var(--ink-3)}
+.hall-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.hall-strip .ch{min-height:0;padding:0;border:0;display:grid;gap:12px;align-content:start}
+.hall-strip .ch-img{display:block;position:relative;aspect-ratio:1;border-radius:999px 999px 10px 10px;overflow:hidden;margin:0}
+.hall-strip .ch-img img{width:100%;height:100%;object-fit:cover}
+.hall-strip h3{font-size:clamp(20px,1.7vw,24px);margin-top:8px}
+.hall-strip p{font-size:15px;color:var(--ink-2)}
+
+/* history as a chronicle */
+.tl-pin{padding-block:24px 120px}
+.tl-track{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.yr{display:grid;grid-template-columns:200px minmax(0,1fr) 280px;gap:8px 32px;padding:28px 0;border-top:1px solid var(--line-d);align-items:start}
+.yr b{grid-column:1;grid-row:1/span 2}
+.yr p,.yr .btn{grid-column:2}
+.yr figure{grid-column:3;grid-row:1/span 2;margin:0}
+.yr.doc figure{width:60%}
+
+/* news as a column of ruled rows */
+.news{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+.post{grid-template-columns:220px minmax(0,1fr) 200px;align-items:center;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.post time{order:1;font-family:var(--f-i);text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+.post h3{order:2;font-size:clamp(22px,2.2vw,30px)}
+.post .post-media{order:3;aspect-ratio:4/3;border-radius:999px 999px 10px 10px}
+
+/* the close on the facade ochre */
+.close-band{background:var(--ochre);color:var(--ink);padding-block:96px;text-align:center}
+.close-inner{display:grid;justify-items:center;gap:20px}
+.close-band .rosette{color:var(--ink)}
+.close-band h2{font-style:italic}
+.close-band p{max-width:560px;color:#2B2410}
+.close-band .btn{margin-top:8px}
+.close-band :focus-visible{outline-color:var(--ink)}
+
+@media (max-width:899px){
+  .visit-split,.visit-panel{grid-template-columns:minmax(0,1fr)}
+  .visit-panel{padding:24px;gap:32px}
+  .visit-photo{min-height:0;aspect-ratio:4/3;height:auto}
+  .ens-pair{grid-template-columns:minmax(0,1fr);gap:32px}
+  .col-row{grid-template-columns:44px minmax(0,1fr) 64px;grid-template-areas:"n h t" "n p t";gap:2px 14px}
+  .col-row .ens-n{grid-area:n}.col-row h3{grid-area:h;font-size:20px}.col-row p{grid-area:p}.col-row .ens-thumb{grid-area:t;width:64px}
+  .hall-body{padding-block:64px 80px}
+  .hall-figures{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+  .hall-figures div{padding:0 0 0 16px}
+  .hall-figures div:nth-child(odd){padding-left:0;border-left:0}
+  .hall-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}
+  .yr{grid-template-columns:110px minmax(0,1fr);gap:4px 16px}
+  .yr figure{grid-column:2;grid-row:auto}
+  .post{grid-template-columns:minmax(0,1fr) 96px;gap:6px 16px}
+  .post time{grid-column:1}.post h3{grid-column:1;font-size:20px}
+  .post .post-media{grid-column:2;grid-row:1/span 2}
+  .close-band{padding-block:72px}
+}
+.ens-pair .col,.ens-list .col{grid-column:auto}
+.visit-col{min-width:0}.visit-col .btn{white-space:normal;max-width:100%;text-align:left;padding-block:12px}
+.ens-pair .col h3::before,.ens-list .col h3::before{content:none;display:none}
+.col-pair .ens-n{margin-top:6px}
+.type-moment{font-style:italic;color:var(--seat);font-size:clamp(34px,4.6vw,72px)}
