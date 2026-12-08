@@ -1,5 +1,6 @@
 ---
 import Frieze from './Frieze.astro';
+import Rosette from './Rosette.astro';
 import Divider from './Divider.astro';
 import { Image } from 'astro:assets';
 import { t, type Lang } from '../i18n/ui';
@@ -35,14 +36,16 @@ const years = [
   </div>
   <div class="tl-pin" id="tl">
     <div class="wrap">
-      <div class="tl-head"><h3>{t(lang, 'milestones')}</h3></div>
+      <div class="tl-head"><h3>{t(lang, 'milestones')}</h3><Divider /></div>
     </div>
     <div class="tl-track" id="track">
       {years.map((m) => (
         <div class:list={['yr', { doc: 'doc' in m }]}>
+          {'image' in m
+            ? <figure><Image src={img(m.image)} alt={t(lang, m.alt)} widths={[400, 700]} sizes="(min-width: 900px) 30vw, 100vw" /></figure>
+            : <div class="yr-orn" aria-hidden="true"><Rosette size={88} /></div>}
           <b class="tnum">{m.y}</b>
           <p>{t(lang, m.text)}</p>
-          {'image' in m && <figure><Image src={img(m.image)} alt={t(lang, m.alt)} width={680} /></figure>}
           {'link' in m && <a class="btn btn-line btn-sm" href="#afisha" style="justify-self:start">{t(lang, 'seasonAfisha')}</a>}
         </div>
       ))}

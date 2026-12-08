@@ -678,3 +678,27 @@ h3{font-size:clamp(22px,2.1vw,30px);line-height:1.18}
   .y85-photos .arc:first-child{grid-column:1/-1}
   .arc.a2,.arc.a3{display:block}
 }
+
+/* «Алты белес»: six milestones as six equal cards, 3 × 2. Each opens with an arch:
+   the archive photograph, or the gold rosette where the year has none. */
+.tl-head{display:block;margin-bottom:40px}
+.tl-head h3{font-size:clamp(32px,3.4vw,52px);line-height:1.05}
+.tl-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
+.yr{display:flex;flex-direction:column;gap:14px;padding:20px 20px 28px;border:1px solid var(--line-d);border-radius:18px;background:rgba(243,238,226,.03)}
+.yr figure,.yr.doc figure,.yr-orn{order:0;margin:0 0 6px;width:100%;aspect-ratio:4/3;border-radius:999px 999px 12px 12px;overflow:hidden;position:relative;grid-column:auto;grid-row:auto}
+.yr figure img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.yr.doc figure img{filter:sepia(.25);object-position:50% 20%}
+.yr figure::after,.yr-orn::after{content:"";position:absolute;inset:7px;border:1px solid var(--gold-line);border-radius:inherit;pointer-events:none}
+.yr-orn{display:grid;place-items:center;background:var(--stage-2)}
+.yr-orn .rosette{color:var(--gold);opacity:.9}
+.yr b{font-size:clamp(48px,4.2vw,64px);line-height:.9;grid-row:auto}
+.yr p{font-size:16px;color:var(--on-stage-2)}
+.yr .btn{align-self:flex-start;margin-top:auto}
+@media (max-width:1040px) and (min-width:900px){.tl-track{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:899px){
+  .tl-track{grid-template-columns:minmax(0,1fr);gap:20px}
+  .yr{padding:16px 16px 24px}
+  .yr figure,.yr.doc figure,.yr-orn{width:100%}
+  .yr b{font-size:44px}
+}
+@media (max-width:899px){.yr-orn{aspect-ratio:auto;height:96px;border-radius:12px}.yr-orn .rosette{width:56px;height:56px}}
