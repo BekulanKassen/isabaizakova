@@ -60,9 +60,4 @@ const Heading = page ? 'h1' : 'h2';
       </span>
     </div>
   </div>
-  {events.length > 0 && (
-    <div class="preview" id="preview" aria-hidden="true">
-      {events.map((e) => <Image src={img(e.image)} alt="" width={600} />)}
-    </div>
-  )}
 </section>

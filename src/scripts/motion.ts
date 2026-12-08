@@ -37,29 +37,5 @@ export function initMotion(): void {
     });
   }
 
-  const pv = document.getElementById('preview'), list = document.getElementById('events');
-  if (pv && list && matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    const pimgs = Array.from(pv.querySelectorAll('img'));
-    gsap.set(pv, { xPercent: -50, yPercent: -50, scale: 0.94 });
-    const xTo = gsap.quickTo(pv, 'x', { duration: 0.55, ease: 'power3' }), yTo = gsap.quickTo(pv, 'y', { duration: 0.55, ease: 'power3' });
-    list.addEventListener('mousemove', (e) => { xTo(e.clientX + 190); yTo(e.clientY); });
-    all('#events .ev').forEach((r) => r.addEventListener('mouseenter', () => {
-      pimgs.forEach((im, k) => im.classList.toggle('on', k === Number(r.dataset.img)));
-      gsap.to(pv, { autoAlpha: 1, scale: 1, duration: 0.35, ease: 'power3.out' });
-    }));
-    list.addEventListener('mouseleave', () => gsap.to(pv, { autoAlpha: 0, scale: 0.94, duration: 0.2, ease: 'power2.out' }));
-  }
-
-  // Ornament: friezes unroll from the centre, cornices draw out, rosettes turn into place. Once each.
-  all('.frieze').forEach((f) => {
-    gsap.fromTo(f, { clipPath: 'inset(0% 50% 0% 50%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.4, ease: 'power3.inOut', scrollTrigger: { trigger: f, start: 'top 92%', once: true } });
-  });
-  all('.divider svg').forEach((d) => {
-    gsap.fromTo(d, { scaleX: 0.3, autoAlpha: 0 }, { scaleX: 1, autoAlpha: 1, duration: 0.9, ease: 'power3.out', scrollTrigger: { trigger: d, start: 'top 90%', once: true } });
-  });
-  all('.rosette').forEach((r) => {
-    gsap.fromTo(r, { rotate: -90, scale: 0.6, autoAlpha: 0 }, { rotate: 0, scale: 1, autoAlpha: 1, duration: 1.1, ease: 'power3.out', scrollTrigger: { trigger: r, start: 'top 92%', once: true } });
-  });
-
   addEventListener('load', () => ScrollTrigger.refresh());
 }
