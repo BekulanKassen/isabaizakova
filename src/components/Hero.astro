@@ -14,7 +14,7 @@ const { lang, next } = Astro.props;
   <div class="hero-media"><Image src={img('hero.webp')} alt={t(lang, 'heroImgAlt')} widths={[800, 1200, 1600]} sizes="100vw" loading="eager" fetchpriority="high" /></div>
   <Rosette class="hero-star" size={640} />
   <div class="wrap hero-content">
-    <div class:list={['hero-grid', { solo: !next }]}>
+    <div class="hero-grid">
       <div>
         <p class="eyebrow" data-in>{t(lang, 'heroEyebrow')}</p>
         <h1 id="h1" style="margin-top:16px">
@@ -26,7 +26,7 @@ const { lang, next } = Astro.props;
           <a class="btn btn-seat" href="#afisha"><span>{t(lang, 'seeAfisha')}</span><Arrow /></a>
         </div>
       </div>
-      {next && <NextConcert lang={lang} event={next} />}
+      {next ? <NextConcert lang={lang} event={next} /> : <div class="hero-logo" data-in><Image src={img('logo-85.jpg')} alt={t(lang, 'logoAlt')} width={798} widths={[400, 798]} sizes="(min-width: 900px) 420px, 80vw" /></div>}
     </div>
     <div class="facts" data-in>
       <div><b class="tnum">1941</b><span>{t(lang, 'factFounded')}</span></div>

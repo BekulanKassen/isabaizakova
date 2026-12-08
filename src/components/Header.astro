@@ -1,5 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import LangSwitch from './LangSwitch.astro';
+import { img } from '../lib/images';
 import { t, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; path: string; home: boolean }
 const { lang, path, home } = Astro.props;
@@ -16,7 +18,7 @@ const buy = home ? '#afisha' : `/${lang}/afisha/`;
 <header class:list={['head', { solid: !home, fixed: !home }]} id="head">
   <div class="wrap">
     <a class="brand" href={home ? '#top' : `/${lang}/`} aria-label={t(lang, 'brandFull')}>
-      <svg viewBox="0 0 38 30" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 29V15a5.5 5.5 0 0 1 11 0v14M13.5 29V12a5.5 5.5 0 0 1 11 0v17M25 29V15a5.5 5.5 0 0 1 11 0v14M1 29h36"/></svg>
+      <Image class="brand-logo" src={img('logo-85.jpg')} alt="" width={144} height={97} loading="eager" />
       <span><span>{t(lang, 'brandTop')}</span><small>{t(lang, 'brandBottom')}</small></span>
     </a>
     <nav class="nav" aria-label={t(lang, 'navMain')}>

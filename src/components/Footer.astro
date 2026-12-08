@@ -1,5 +1,7 @@
 ---
 import Frieze from './Frieze.astro';
+import { Image } from 'astro:assets';
+import { img } from '../lib/images';
 import { t, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; home: boolean }
 const { lang, home } = Astro.props;
@@ -9,7 +11,7 @@ const base = home ? '' : `/${lang}/`;
   <Frieze tone="gold" />
   <div class="wrap">
     <div class="foot-top">
-      <div><p class="foot-brand">{t(lang, 'brandTop')}<br><em>{t(lang, 'brandBottom')}</em></p></div>
+      <div><Image class="foot-logo" src={img('logo-85.jpg')} alt={t(lang, 'logoAlt')} width={480} /><p class="foot-brand">{t(lang, 'brandTop')}<br><em>{t(lang, 'brandBottom')}</em></p></div>
       <div><h4>{t(lang, 'footSite')}</h4><ul>
         <li><a href={`/${lang}/afisha/`}>{t(lang, 'navAfisha')}</a></li>
         <li><a href={`${base}#ujymdar`}>{t(lang, 'navEnsembles')}</a></li>

@@ -518,3 +518,16 @@ h3{font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.2}
 .next .btn-seat{background:var(--garnet);color:#fff}
 .hero .eyebrow,.on-dark .eyebrow,.hall-cap .eyebrow{background:var(--sky);color:var(--violet-3)}
 #tarih .divider path:nth-child(2){fill:var(--violet)}
+
+/* The 85th-season logo (supplied by the client). The JPEG has white corners: clip to the oval. */
+.brand-logo,.hero-logo img,.foot-logo{clip-path:ellipse(49.6% 49.4% at 50% 50%);height:auto}
+.brand-logo{width:auto;height:46px;flex:none}
+.brand{gap:12px}
+.hero-star{display:none}
+.hero-logo{align-self:center;justify-self:end;width:min(100%,420px)}
+.hero-logo img{width:100%}
+.foot-logo{width:220px;margin-bottom:28px}
+@media (max-width:899px){
+  .brand-logo{height:38px}
+  .hero-logo{justify-self:start;width:min(100%,240px);order:2}
+}
